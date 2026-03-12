@@ -1,0 +1,16 @@
+/**
+ * CF7 Google Address Autocomplete — frontend styles.
+ *
+ * The address field is a standard CF7 [text] input, so all sizing, borders,
+ * and font styles come from your theme's CF7 stylesheet automatically.
+ * This file only contains the one rule that cannot be handled by the theme.
+ */
+
+/*
+ * Ensure the Google Places autocomplete dropdown always appears above modals,
+ * sticky headers, and other high-z-index elements. The .pac-container is
+ * appended to <body> by Google's API outside of any form context.
+ */
+.pac-container {
+    z-index: 99999;
+}
